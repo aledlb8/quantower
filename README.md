@@ -4,7 +4,11 @@ Download the installer Quantower.exe file from the release page. It's the origin
 
 # How to use
 
-In order to have the "free" all in one license you can either download the already patched dlls from the release page or you can use the python script to do it yourself. The dlls needed are in C:\Quantower\TradingPlatform\v1.145.17\bin or wherever you installed quantower.
+In order to have the "free" all in one license you can either download the already patched dlls from the release page or you can use the python script to do it yourself. The dlls needed are in `C:\Quantower\TradingPlatform\v1.145.17\bin` or wherever you installed quantower.
+
+## Other Notes
+
+I don't know if this patch can work on future versions, the current version it works is v1.145.17, if quantower updates and the patch doesn't work just create an issue and I'll see what I can do, or if you fix it, open a pull request.
 
 # Quantower Patch Notes
 
@@ -313,7 +317,3 @@ LicencesManager::GetLicenceRuleItem("ANY_FAKE_KEY") returns ALLINONE_PACKAGE.
 AuthenticodeExaminer.FileInspector.Validate(TradingPlatform.BusinessLayer.dll) returns Valid.
 No direct Environment.Exit call sites remain in patched TradingPlatform.BusinessLayer.dll.
 ```
-
-## Other Notes
-
-I don't know if this patch can work on future versions, the current version it works is v1.145.17, if quantower updates and the patch doesn't work just create an issue and I'll see what I can do, or if you fix it, open a pull request.
