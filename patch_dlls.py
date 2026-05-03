@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Patch the two DLLs used by the challenge:
+Patch the two DLLs:
 
     python patch_dlls.py TradingPlatform.BusinessLayer.dll AuthenticodeExaminer.dll
 

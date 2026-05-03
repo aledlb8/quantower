@@ -1,6 +1,6 @@
 # Start
 
-Download the installer Quantower.exe file from the release page. It's the original file, I just upload it so you can have the version of quantower that this patch was made to work with.
+Download the installer `Quantower.exe` file from the release page. It's the original file, I just upload it so you can have the version of quantower that this patch was made to work with.
 
 # How to use
 
